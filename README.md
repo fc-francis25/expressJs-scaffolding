@@ -14,6 +14,7 @@
 ## Dependencies
 - npm install express mongoose dotenv cors morgan
 - npm install -D typescript ts-node-dev @types/node @types/express @types/morgan @types/cors
+- npm install express-asynch-handler
 
 ## Extensions
 Used extensions to test locally in VScode
